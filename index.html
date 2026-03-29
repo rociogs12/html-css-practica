@@ -1,0 +1,920 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix</title>
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+
+  <body>
+    <header id="netflix_header">
+      <div id="netflix_logo">
+        <a href="">
+          <svg
+            fill="red"
+            width="3458pt"
+            height="929pt"
+            version="1.0"
+            viewBox="0 0 3458 929"
+            xmlns="http://www.w3.org/2000/svg"
+            id="logo"
+          >
+            <g transform="translate(0 929) scale(.1 -.1)">
+              <path
+                d="m0 4645c0-2549 3-4635 8-4635 4 0 120 16 257 35 138 19 459 62 715 95 255 33 465 62 467 63 1 2 5 1138 9 2526l7 2523 38-108c21-60 117-338 213-619 447-1307 1425-4080 1444-4096 4-3 185 16 402 42s569 67 781 91l386 43 6 2510c4 1380 7 3332 7 4338v1827h-723-724l-6-1867c-4-1028-7-2203-8-2613v-745l-138 405c-215 631-338 966-731 1990-449 1169-598 1581-819 2250-81 245-156 474-167 510l-20 65-702 3-702 2v-4635z"
+              />
+              <path
+                d="m6150 9053c-1-126-5-2048-10-4273-5-2224-7-4046-5-4048s217 14 477 37c982 85 2086 168 2968 221 283 17 534 33 558 36l42 5v715c0 486-3 714-10 714-42 0-2445-157-2522-165l-58-6v1084 1084l338 6c185 4 628 7 985 7h647v413c0 226 3 551 7 721l6 309-554-7c-305-3-749-9-986-12l-433-7v975 975l158 6c86 4 670 7 1296 7h1139l-6 503c-4 276-7 598-7 715v212h-2015-2015v-227z"
+              />
+              <path
+                d="m11122 8568 3-713 1508-10-2-3348-2-3347h61c56 0 689 19 1196 36l191 6 7 82c3 44 6 1542 6 3327v3246l458 6c251 4 593 7 760 7h302v710 710h-2245-2245l2-712z"
+              />
+              <path
+                d="m16560 5255v-4025h720 720v1660 1660l985-2 985-3v713 712h-985-985v940 940h1305 1305v715 715h-2025-2025v-4025z"
+              />
+              <path
+                d="m21548 5341c-3-2167-3-3997 0-4068l4-129 607-22c1270-48 2069-87 3224-158l107-7v716c0 618-2 717-14 717-8 0-345 20-748 45-403 24-915 53-1138 65-223 11-447 23-499 26l-94 6 14 6748h-729-729l-5-3939z"
+              />
+              <path
+                d="m26695 5078c4-2312 9-4205 11-4207s54-8 116-13c319-25 1210-99 1261-104l57-7v4267 4266h-726-727l8-4202z"
+              />
+              <path
+                d="m29399 9258c5-13 101-252 214-533 248-617 409-1026 877-2235 197-509 413-1064 479-1235 67-170 121-315 121-322 0-32-1127-2640-1748-4043l-99-225 321-37c176-20 508-59 736-86 228-28 430-52 449-54l34-3 102 245c57 135 187 439 290 675 275 632 476 1103 572 1340 47 116 89 214 93 218 4 5 17-17 29-48 81-215 234-609 432-1109 268-675 398-1011 516-1331 46-126 85-231 86-232 2-1 153-22 337-47s557-77 829-116c272-38 496-68 498-67 13 13-1012 2666-1696 4389l-201 508 206 482c114 266 380 881 591 1368 555 1274 1024 2365 1074 2496l9 24h-794-794l-42-102c-23-57-250-589-505-1183s-471-1098-480-1120l-16-40-84 222c-125 331-405 1058-645 1676l-213 547h-793-794l9-22z"
+              />
+            </g>
+          </svg>
+        </a>
+      </div>
+      <div id="netflix_navs">
+        <nav id="nav_primary">
+          <ul id="nav_primary_list">
+            <li class="menu">
+              <button id="menu_btn">Menú</button>
+            </li>
+
+            <li id="inicio" class="nav_primary_item"><a href="">Inicio</a></li>
+            <li id="series" class="nav_primary_item"><a href="">Series</a></li>
+            <li id="peliculas" class="nav_primary_item">
+              <a href="">Películas</a>
+            </li>
+            <li id="juegos" class="nav_primary_item"><a href="">Juegos</a></li>
+            <li id="novedades" class="nav_primary_item">
+              <a href="">Novedades más vistas</a>
+            </li>
+            <li id="mi_lista" class="nav_primary_item">
+              <a href="">Mi Lista</a>
+            </li>
+            <li id="explorar" class="nav_primary_item">
+              <a href="">Explorar por idiomas</a>
+            </li>
+          </ul>
+        </nav>
+        <nav id="nav_secondary">
+          <ul>
+            <li id="busqueda" class="nav_secondary_item">
+              <a href="">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  data-icon="MagnifyingGlassMedium"
+                  data-icon-id=":R2ckiaq:"
+                  aria-hidden="true"
+                  class="search-icon"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  role="img"
+                >
+                  <path
+                    fill="currentColor"
+                    fill-rule="evenodd"
+                    d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0m-1.38 7.03a9 9 0 1 1 1.41-1.41l5.68 5.67-1.42 1.42z"
+                    clip-rule="evenodd"
+                  ></path>
+                </svg>
+              </a>
+            </li>
+            <li id="notificaciones" class="nav_secondary_item">
+              <a href="">
+                <svg
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  data-icon="BellMedium"
+                  data-icon-id=":Raskiaq:"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  role="img"
+                >
+                  <path
+                    fill="currentColor"
+                    fill-rule="evenodd"
+                    d="M13 4.07A7 7 0 0 1 19 11v4.25q1.58.12 3.1.28l-.2 2a93 93 0 0 0-19.8 0l-.2-2q1.52-.15 3.1-.28V11a7 7 0 0 1 6-6.93V2h2zm4 11.06V11a5 5 0 0 0-10 0v4.13a97 97 0 0 1 10 0m-8.37 4.24C8.66 20.52 10.15 22 12 22s3.34-1.48 3.37-2.63c.01-.22-.2-.37-.42-.37h-5.9c-.23 0-.43.15-.42.37"
+                    clip-rule="evenodd"
+                  ></path>
+                </svg>
+              </a>
+            </li>
+            <li id="perfil" class="nav_secondary_item">
+              <a href="">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="feather feather-user"
+                >
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="netflix_main">
+      <section class="hero image-1">
+        <div class="hero__content">
+          <div class="hero__title">Die My Love</div>
+          <div class="hero__description">
+            Esta es una breve sinopsis de la película que no debe ocupar más de
+            tres líneas. Describe lo esencial de la historia para captar la
+            atención del usuario.
+          </div>
+          <div class="hero__buttons">
+            <button class="btn btn-play">▶ Reproducir</button>
+            <button class="btn btn-info">ℹ Más información</button>
+          </div>
+        </div>
+      </section>
+      <section class="row row-featured">
+        <h2 class="row__title">Recomendaciones para ti</h2>
+        <div class="row__viewport">
+          <div class="row__container">
+            <div class="card">
+              <img src="assets/img/bugonia.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">Bugonia</p>
+                <p>16+</p>
+                <p>1h 58min · HD</p>
+                <p>Thriller · Drama</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/materialists.jpg" alt="" />
+
+              <div class="card__info">
+                <p class="info-title">Materialistas</p>
+                <p>12+</p>
+                <p>1h 56min · HD</p>
+                <p>Comedia · Romance</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/die-my-love.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">Die My Love</p>
+                <p>16+</p>
+                <p>1h 59min · HD</p>
+                <p>Thriller · Drama</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/christy.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">Bugonia</p>
+                <p>16+</p>
+                <p>2h 15min · HD</p>
+                <p>Biopic · Drama</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/uglystepsister.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">La hermanastra fea</p>
+                <p>18+</p>
+                <p>1h 49min · HD</p>
+                <p>Body-Horror · Terror</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/la-evaluacion.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">La evaluación</p>
+                <p>16+</p>
+                <p>1h 54min · HD</p>
+                <p>Distopía · Drama</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/bugonia.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">Bugonia</p>
+                <p>16+</p>
+                <p>2h 10min · HD</p>
+                <p>Thriller · Drama</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="row">
+        <h2 class="row__title">Añadidas recientemente</h2>
+        <div class="row__viewport">
+          <div class="row__container">
+            <div class="card">
+              <img src="assets/img/bugonia.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">Bugonia</p>
+                <p>16+</p>
+                <p>1h 58min · HD</p>
+                <p>Thriller · Drama</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/materialists.jpg" alt="" />
+
+              <div class="card__info">
+                <p class="info-title">Materialistas</p>
+                <p>12+</p>
+                <p>1h 56min · HD</p>
+                <p>Comedia · Romance</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/die-my-love.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">Die My Love</p>
+                <p>16+</p>
+                <p>1h 59min · HD</p>
+                <p>Thriller · Drama</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/christy.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">Bugonia</p>
+                <p>16+</p>
+                <p>2h 15min · HD</p>
+                <p>Biopic · Drama</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/uglystepsister.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">La hermanastra fea</p>
+                <p>18+</p>
+                <p>1h 49min · HD</p>
+                <p>Body-Horror · Terror</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/la-evaluacion.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">La evaluación</p>
+                <p>16+</p>
+                <p>1h 54min · HD</p>
+                <p>Distopía · Drama</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/bugonia.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">Bugonia</p>
+                <p>16+</p>
+                <p>2h 10min · HD</p>
+                <p>Thriller · Drama</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="row">
+        <h2 class="row__title">Dramas aclamados por la crítica</h2>
+        <div class="row__viewport">
+          <div class="row__container">
+            <div class="card">
+              <img src="assets/img/bugonia.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">Bugonia</p>
+                <p>16+</p>
+                <p>1h 58min · HD</p>
+                <p>Thriller · Drama</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/materialists.jpg" alt="" />
+
+              <div class="card__info">
+                <p class="info-title">Materialistas</p>
+                <p>12+</p>
+                <p>1h 56min · HD</p>
+                <p>Comedia · Romance</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/die-my-love.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">Die My Love</p>
+                <p>16+</p>
+                <p>1h 59min · HD</p>
+                <p>Thriller · Drama</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/christy.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">Bugonia</p>
+                <p>16+</p>
+                <p>2h 15min · HD</p>
+                <p>Biopic · Drama</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/uglystepsister.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">La hermanastra fea</p>
+                <p>18+</p>
+                <p>1h 49min · HD</p>
+                <p>Body-Horror · Terror</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/la-evaluacion.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">La evaluación</p>
+                <p>16+</p>
+                <p>1h 54min · HD</p>
+                <p>Distopía · Drama</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="assets/img/bugonia.jpg" alt="" />
+              <div class="card__info">
+                <p class="info-title">Bugonia</p>
+                <p>16+</p>
+                <p>2h 10min · HD</p>
+                <p>Thriller · Drama</p>
+                <div class="play-icon">
+                  <a href="">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="feather feather-play-circle"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="netflix-footer">
+      <div class="footer__social">
+        <div class="facebook">
+          <a href="https://www.facebook.com/netflixespana/">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="feather feather-facebook"
+            >
+              <path
+                d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+              ></path>
+            </svg>
+          </a>
+        </div>
+        <div class="instagram">
+          <a href="https://www.instagram.com/netflix">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="feather feather-instagram"
+            >
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+        </div>
+        <div class="twitter">
+          <a href="https://x.com/netflix">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="feather feather-twitter"
+            >
+              <path
+                d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"
+              ></path>
+            </svg>
+          </a>
+        </div>
+        <div class="youtube">
+          <a href="https://www.youtube.com/@Netflix">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="feather feather-youtube"
+            >
+              <path
+                d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"
+              ></path>
+              <polygon
+                points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"
+              ></polygon>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <a href="">Audiodescripción</a>
+        <a href="">Inversores</a>
+        <a href="">Avisos legales</a>
+        <a href="">Opciones de anuncios</a>
+        <a href="">Centro de ayuda</a>
+        <a href="">Empleo</a>
+        <a href="">Preferencias de cookies</a>
+        <a href="">Tarjetas de regalo</a>
+        <a href="">Términos de uso</a>
+        <a href="">Información corporativa</a>
+        <a href="">Zona de prensa</a>
+        <a href="">Privacidad</a>
+        <a href="">Contáctanos</a>
+      </div>
+      <div class="footer__copyright">
+        <p>2026. Netflix, Inc. Práctica Rocío Marzo, Madrid.</p>
+      </div>
+    </footer>
+    <script>
+      window.onscroll = function () {
+        scrollFunction();
+      };
+
+      function scrollFunction() {
+        const header = document.getElementById("netflix_header");
+        if (
+          document.body.scrollTop > 40 ||
+          document.documentElement.scrollTop > 40
+        ) {
+          header.style.background = "#000000";
+        } else {
+          header.style.background = "transparent";
+        }
+      }
+      const button = document.getElementById("menu_btn");
+      const navList = document.getElementById("nav_primary_list");
+
+      button.addEventListener("click", function () {
+        navList.classList.toggle("show");
+      });
+    </script>
+  </body>
+</html>
